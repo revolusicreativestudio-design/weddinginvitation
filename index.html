@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Order Wedding Invitation | Revolusi Creative Studio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif Elegan) & Plus Jakarta Sans (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: {
+                            50: '#FDFBF7',
+                            100: '#F9F5EC',
+                            200: '#F2E9D8',
+                        },
+                        sage: {
+                            50: '#F4F7F4',
+                            100: '#E5ECE5',
+                            200: '#C9D8C9',
+                            500: '#6B856E',
+                            600: '#556C58',
+                            700: '#435646',
+                            800: '#354538',
+                        },
+                        champagne: {
+                            400: '#D4B475',
+                            500: '#C59E56',
+                            600: '#A8823E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ivory-50 text-stone-800 font-sans antialiased selection:bg-sage-200 selection:text-sage-800 min-h-screen flex flex-col">
+
+    <!-- Dekorasi Latar Atas -->
+    <div class="fixed inset-x-0 top-0 h-2 bg-gradient-to-r from-sage-600 via-champagne-500 to-sage-600 z-50"></div>
+
+    <!-- Top Utility Bar -->
+    <header class="bg-white/80 backdrop-blur-md border-b border-ivory-200 sticky top-0 z-40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-xs sm:text-sm text-sage-700 font-medium">
+                <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span id="draft-status">Draft tersimpan otomatis</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <button type="button" onclick="openModal('guideModal')" class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full bg-sage-50 text-sage-700 hover:bg-sage-100 border border-sage-200 transition">
+                    <i data-lucide="info" class="w-3.5 h-3.5 text-champagne-600"></i>
+                    <span class="hidden sm:inline">Info Pengiriman Email</span>
+                    <span class="sm:hidden">Info</span>
+                </button>
+                <button type="button" onclick="openModal('resetModal')" class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full text-stone-500 hover:text-rose-600 hover:bg-rose-50 transition">
+                    <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                    <span>Reset</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+
+        <!-- Hero / Header Card -->
+        <div class="relative bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-ivory-200 text-center overflow-hidden mb-8">
+            <!-- Ornamen Sudut Halus -->
+            <div class="absolute -top-12 -left-12 w-36 h-36 rounded-full bg-sage-50 opacity-70 pointer-events-none"></div>
+            <div class="absolute -bottom-12 -right-12 w-40 h-40 rounded-full bg-ivory-100 opacity-80 pointer-events-none"></div>
+
+            <div class="relative z-10">
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-sage-50 border border-sage-200 text-champagne-600 mb-4 shadow-sm">
+                    <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                </div>
+                <p class="uppercase tracking-[0.25em] text-xs font-semibold text-champagne-600 mb-2">
+                    by Revolusi Creative Studio
+                </p>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-sage-800 tracking-tight leading-tight">
+                    FORM ORDER WEDDING INVITATION
+                </h1>
+                <div class="flex items-center justify-center gap-3 my-4">
+                    <span class="h-px w-12 bg-champagne-400/60"></span>
+                    <i data-lucide="sparkles" class="w-4 h-4 text-champagne-500"></i>
+                    <span class="h-px w-12 bg-champagne-400/60"></span>
+                </div>
+                <p class="text-stone-600 text-sm sm:text-base max-w-lg mx-auto">
+                    "Silahkan isi data dibawah ini ya kak" — Pastikan penulisan nama, gelar, tanggal, dan alamat sudah sesuai agar hasil undangan digital tampil sempurna.
+                </p>
+            </div>
+        </div>
+
+        <!-- Formulir Utama dengan Action langsung ke FormSubmit.co -->
+        <form id="weddingOrderForm"
+              action="https://formsubmit.co/revolusicreativestudio@gmail.com"
+              method="POST"
+              enctype="multipart/form-data"
+              class="space-y-8">
+
+            <!-- Konfigurasi Hidden FormSubmit.co -->
+            <input type="hidden" name="_subject" id="hiddenSubject" value="Order Undangan Digital Baru - Revolusi Creative Studio">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" style="display:none">
+
+            <!-- SECTION 0: DATA PEMESAN & TEMA -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">0</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Data Pemesan & Pilihan Tema</h2>
+                        <p class="text-xs text-stone-500">Informasi kontak pemesan untuk koordinasi revisi & pengiriman link undangan</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Pemesan <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Nama_Pemesan" id="namaPemesan" required placeholder="Contoh: Rina Marlina"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            No WA Aktif <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="tel" name="No_WA_Aktif" id="noWa" required placeholder="Contoh: 081234567890"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            E-Mail <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="email" name="Email_Pemesan" id="emailPemesan" required placeholder="Contoh: rina@email.com"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Tema Undangan <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="space-y-2">
+                            <select id="temaSelect" onchange="handleTemaChange(this.value)"
+                                class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                                <option value="">-- Pilih Tema atau Isi Manual --</option>
+                                <option value="Elegant Sage & Gold">Elegant Sage & Gold</option>
+                                <option value="Luxury Javanese Classic">Luxury Javanese Classic</option>
+                                <option value="Minimalist Ivory Floral">Minimalist Ivory Floral</option>
+                                <option value="Rustic Botanical">Rustic Botanical</option>
+                                <option value="Modern Editorial Monokrom">Modern Editorial Monokrom</option>
+                                <option value="Islami Maroon & Champagne">Islami Maroon & Champagne</option>
+                                <option value="CUSTOM">Tulis Nama / Kode Tema Manual...</option>
+                            </select>
+                            <input type="text" name="Tema_Undangan" id="temaInput" required placeholder="Ketik nama / kode tema undangan..."
+                                class="hidden w-full rounded-xl border border-champagne-400 bg-white px-4 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 1: CALON MEMPELAI WANITA -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">1</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Calon Mempelai Wanita</h2>
+                        <p class="text-xs text-stone-500">Sertakan gelar akademik/profesi jika ingin dicantumkan</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Lengkap Mempelai Wanita <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Wanita_Nama_Lengkap" required placeholder="Contoh: Siti Fatimah Azzahra, S.Pd."
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Panggilan <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Wanita_Nama_Panggilan" required placeholder="Contoh: Fatimah / Zahra"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Putri ke-
+                        </label>
+                        <input type="text" name="Wanita_Putri_Ke" placeholder="Contoh: Pertama / Kedua / Anak ke-1"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Orang Tua (Bapak & Ibu) <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Wanita_Nama_Ortu" required placeholder="Contoh: Bapak H. Ahmad Fauzi & Ibu Hj. Aminah"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: CALON MEMPELAI PRIA -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">2</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Calon Mempelai Pria</h2>
+                        <p class="text-xs text-stone-500">Lengkapi data mempelai pria & urutan penulisan nama</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Lengkap Mempelai Pria <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Pria_Nama_Lengkap" required placeholder="Contoh: Muhammad Rizky Pratama, S.T."
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Panggilan <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Pria_Nama_Panggilan" required placeholder="Contoh: Rizky"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Putra ke-
+                        </label>
+                        <input type="text" name="Pria_Putra_Ke" placeholder="Contoh: Pertama / Kedua / Anak ke-2"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Nama Orang Tua (Bapak & Ibu) <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Pria_Nama_Ortu" required placeholder="Contoh: Bapak Drs. Hendra Wijaya & Ibu Siti Nurhaliza"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2 pt-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-2">
+                            Pria / Wanita yang didahulukan penulisannya di undangan <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="relative flex items-center gap-3 p-3.5 rounded-xl border border-stone-200 bg-ivory-50/50 cursor-pointer hover:border-sage-500 transition has-[:checked]:border-sage-600 has-[:checked]:bg-sage-50">
+                                <input type="radio" name="Urutan_Mempelai_Didahulukan" value="Mempelai Wanita terlebih dahulu" checked
+                                    class="w-4 h-4 text-sage-600 focus:ring-sage-500">
+                                <span class="text-sm font-medium text-stone-800">Mempelai Wanita terlebih dahulu</span>
+                            </label>
+                            <label class="relative flex items-center gap-3 p-3.5 rounded-xl border border-stone-200 bg-ivory-50/50 cursor-pointer hover:border-sage-500 transition has-[:checked]:border-sage-600 has-[:checked]:bg-sage-50">
+                                <input type="radio" name="Urutan_Mempelai_Didahulukan" value="Mempelai Pria terlebih dahulu"
+                                    class="w-4 h-4 text-sage-600 focus:ring-sage-500">
+                                <span class="text-sm font-medium text-stone-800">Mempelai Pria terlebih dahulu</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: AKAD / PEMBERKATAN -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">3</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Akad Nikah / Pemberkatan</h2>
+                        <p class="text-xs text-stone-500">Detail waktu dan lokasi pelaksanaan prosesi utama</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Hari, Tanggal <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Akad_Hari_Tanggal" id="akadTanggal" required placeholder="Contoh: Minggu, 20 Desember 2026"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Jam / Pukul <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Akad_Jam" id="akadJam" required placeholder="Contoh: 08.00 WIB - Selesai"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Tempat (Nama Masjid / Gedung / Rumah) <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" name="Akad_Tempat" id="akadTempat" required placeholder="Contoh: Masjid Agung At-Taqwa / Kediaman Mempelai Wanita"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Alamat Lengkap Akad <span class="text-rose-500">*</span>
+                        </label>
+                        <textarea name="Akad_Alamat" id="akadAlamat" rows="2" required placeholder="Contoh: Jl. Kartini No. 12, Kejaksan, Kota Cirebon, Jawa Barat"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: RESEPSI -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">4</span>
+                        <div>
+                            <h2 class="font-serif text-2xl font-bold text-sage-800">Acara Resepsi</h2>
+                            <p class="text-xs text-stone-500">Detail waktu dan tempat acara resepsi</p>
+                        </div>
+                    </div>
+
+                    <label class="inline-flex items-center gap-2 text-xs font-medium bg-sage-50 text-sage-800 px-3.5 py-2 rounded-xl border border-sage-200 cursor-pointer hover:bg-sage-100 transition">
+                        <input type="checkbox" id="sameAsAkad" onchange="copyAkadToResepsi(this)" class="rounded text-sage-600 focus:ring-sage-500">
+                        <span>Samakan tanggal & lokasi dengan Akad</span>
+                    </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Hari, Tanggal
+                        </label>
+                        <input type="text" name="Resepsi_Hari_Tanggal" id="resepsiTanggal" placeholder="Contoh: Minggu, 20 Desember 2026"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Jam / Pukul
+                        </label>
+                        <input type="text" name="Resepsi_Jam" id="resepsiJam" placeholder="Contoh: 11.00 WIB - 14.00 WIB"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Tempat Resepsi
+                        </label>
+                        <input type="text" name="Resepsi_Tempat" id="resepsiTempat" placeholder="Contoh: Gedung Islamic Centre / Ballroom Hotel"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Alamat Lengkap Resepsi
+                        </label>
+                        <textarea name="Resepsi_Alamat" id="resepsiAlamat" rows="2" placeholder="Contoh: Jl. Tuparev No. 45, Kedawung, Cirebon"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: DENAH LOKASI (GOOGLE MAPS) -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">5</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Denah Lokasi (Link Google Maps)</h2>
+                        <p class="text-xs text-stone-500">Salin link share dari aplikasi Google Maps agar tombol navigasi tamu akurat</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Link Google Maps Akad
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-stone-400">
+                                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            </span>
+                            <input type="url" name="Maps_Link_Akad" id="mapsAkad" placeholder="https://maps.app.goo.gl/..."
+                                class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 pl-10 pr-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">
+                            Link Google Maps Resepsi
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-stone-400">
+                                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            </span>
+                            <input type="url" name="Maps_Link_Resepsi" id="mapsResepsi" placeholder="https://maps.app.goo.gl/... (Kosongkan jika sama)"
+                                class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 pl-10 pr-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: KADO FISIK (BOLEH KOSONG) -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center justify-between gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">6</span>
+                        <div>
+                            <h2 class="font-serif text-2xl font-bold text-sage-800">Alamat Pengiriman Kado</h2>
+                            <p class="text-xs text-stone-500">Opsional — Boleh dikosongkan jika tidak menampilkan fitur kirim kado fisik</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-ivory-100 text-stone-600 border border-ivory-200">Boleh Kosong</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-6 gap-5">
+                    <div class="sm:col-span-4">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">Jalan</label>
+                        <input type="text" name="Kado_Jalan" placeholder="Contoh: Jl. Melati Raya"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">No Rumah</label>
+                        <input type="text" name="Kado_No_Rumah" placeholder="Contoh: No. 18A / Blok B2"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">Kelurahan / Desa</label>
+                        <input type="text" name="Kado_Kelurahan" placeholder="Contoh: Kesambi"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">Kecamatan</label>
+                        <input type="text" name="Kado_Kecamatan" placeholder="Contoh: Kesambi"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">Kota / Kabupaten</label>
+                        <input type="text" name="Kado_Kota" placeholder="Contoh: Kota Cirebon"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+
+                    <div class="sm:col-span-6">
+                        <label class="block text-sm font-semibold text-stone-700 mb-1.5">Contact Penerima (Nama & No HP)</label>
+                        <input type="text" name="Kado_Contact" placeholder="Contoh: Ibu Aminah (0812-3456-7890)"
+                            class="w-full rounded-xl border border-stone-300 bg-ivory-50/40 px-4 py-3 text-sm focus:border-sage-600 focus:bg-white focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 7: AMPLOP DIGITAL (BOLEH KOSONG & DINAMIS) -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center justify-between gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">7</span>
+                        <div>
+                            <h2 class="font-serif text-2xl font-bold text-sage-800">Amplop Digital</h2>
+                            <p class="text-xs text-stone-500">Opsional — Rekening Bank / E-Wallet untuk tanda kasih tamu</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-ivory-100 text-stone-600 border border-ivory-200">Boleh Kosong</span>
+                </div>
+
+                <div id="bankAccountsContainer" class="space-y-4">
+                    <!-- Rekening 1 -->
+                    <div class="bank-item p-4 sm:p-5 rounded-2xl bg-ivory-50/70 border border-ivory-200 relative">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-sage-700">Rekening / E-Wallet #1</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-600 mb-1">Bank / E-Wallet</label>
+                                <input type="text" name="Amplop_1_Bank" placeholder="BCA"
+                                    class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-600 mb-1">Nama Pemilik Rekening</label>
+                                <input type="text" name="Amplop_1_Nama" placeholder="Abu Bakar"
+                                    class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-600 mb-1">Nomor Rekening / HP</label>
+                                <input type="text" name="Amplop_1_Norek" placeholder="12345678"
+                                    class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" onclick="addBankAccount()"
+                    class="mt-4 inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-sage-700 hover:text-sage-800 bg-sage-50 hover:bg-sage-100 border border-sage-200 px-4 py-2.5 rounded-xl transition">
+                    <i data-lucide="plus-circle" class="w-4 h-4 text-champagne-600"></i>
+                    <span>+ Tambah Rekening / E-Wallet</span>
+                </button>
+            </section>
+
+            <!-- SECTION 8: UPLOAD FOTO -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-ivory-200 transition hover:border-sage-200">
+                <div class="flex items-center gap-3 pb-4 mb-6 border-b border-ivory-200">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-sage-700 text-white font-serif font-bold text-base">8</span>
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-sage-800">Upload Foto Prewedding / Mempelai</h2>
+                        <p class="text-xs text-stone-500">Unggah foto terbaik untuk ditampilkan pada galeri & sampul undangan</p>
+                    </div>
+                </div>
+
+                <!-- Dropzone -->
+                <div id="dropzone"
+                    class="border-2 border-dashed border-sage-300 hover:border-sage-600 bg-ivory-50/50 hover:bg-sage-50/40 rounded-2xl p-6 sm:p-10 text-center cursor-pointer transition group">
+                    <input type="file" id="photoInput" name="attachment" multiple accept="image/*" class="hidden">
+                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-white border border-ivory-200 text-sage-600 group-hover:scale-105 transition shadow-sm mb-3">
+                        <i data-lucide="image-plus" class="w-7 h-7 text-champagne-600"></i>
+                    </div>
+                    <p class="text-sm sm:text-base font-semibold text-sage-800">
+                        Klik untuk pilih foto atau seret & lepas (Drag & Drop) ke sini
+                    </p>
+                    <p class="text-xs text-stone-500 mt-1">
+                        Mendukung format JPG, PNG, WEBP (Bisa memilih banyak foto sekaligus)
+                    </p>
+                </div>
+
+                <!-- Preview Grid -->
+                <div id="photoPreviewGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-5 hidden"></div>
+
+                <!-- Catatan Resolusi Tinggi -->
+                <div class="mt-4 flex items-start gap-2.5 p-3.5 rounded-xl bg-amber-50/80 border border-amber-200/80 text-xs text-amber-900">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                    <p>
+                        <strong>Catatan Resolusi Foto:</strong> Disarankan mengunggah foto asli (resolusi tinggi / tidak pecah) agar tampilan undangan terlihat tajam. Jika ukuran total foto melebihi batas lampiran email (10MB), kakak juga dapat mengirimkannya via Google Drive / WhatsApp Dokumen setelah form ini terkirim.
+                    </p>
+                </div>
+            </section>
+
+            <!-- PANEL AKSI & PENGIRIMAN -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-sage-200 space-y-4">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-center sm:text-left">
+                        <p class="text-xs uppercase tracking-wider font-semibold text-champagne-600">Tujuan Pengiriman Otomatis</p>
+                        <p class="text-sm font-medium text-stone-700 flex items-center justify-center sm:justify-start gap-1.5 mt-0.5">
+                            <i data-lucide="mail-check" class="w-4 h-4 text-sage-600"></i>
+                            <span>revolusicreativestudio@gmail.com</span>
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row w-full sm:w-auto gap-3">
+                        <button type="button" onclick="openPreviewSummary()"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl border border-sage-300 bg-sage-50 hover:bg-sage-100 text-sage-800 font-semibold text-sm transition">
+                            <i data-lucide="file-text" class="w-4 h-4"></i>
+                            <span>Preview & Salin Teks</span>
+                        </button>
+
+                        <button type="submit" id="submitBtn"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-sage-700 to-sage-600 hover:from-sage-800 hover:to-sage-700 text-white font-semibold text-sm shadow-lg shadow-sage-700/20 transition transform active:scale-[0.99]">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span>Kirim Data Order Sekarang</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-ivory-200 bg-white py-6 mt-12">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="font-serif text-lg font-bold text-sage-800">Revolusi Creative Studio</p>
+            <p class="text-xs text-stone-500 mt-1">Digital Wedding Invitation & Creative Design • revolusicreativestudio@gmail.com</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-sage-800 text-white px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-sm font-medium">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400"></i>
+            <span id="toastMessage">Berhasil disalin!</span>
+        </div>
+    </div>
+
+    <!-- MODAL 1: PANDUAN AKTIVASI & OPSI PENGIRIMAN -->
+    <div id="guideModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-ivory-200 animate-fade-in">
+            <div class="flex items-center justify-between pb-3 border-b border-ivory-200">
+                <h3 class="font-serif text-2xl font-bold text-sage-800">Panduan Aktivasi & Pengiriman</h3>
+                <button type="button" onclick="closeModal('guideModal')" class="p-1.5 rounded-full hover:bg-stone-100 text-stone-500">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="py-4 space-y-3 text-sm text-stone-600 leading-relaxed">
+                <div class="p-3.5 rounded-2xl bg-sage-50 border border-sage-200 text-sage-900">
+                    <p class="font-semibold mb-1">1. Aktivasi Pertama Kali (Khusus Admin Studio):</p>
+                    <p class="text-xs">
+                        Form ini terhubung ke <strong>FormSubmit.co</strong> untuk mengirim data & foto langsung ke <code class="bg-white px-1.5 py-0.5 rounded border">revolusicreativestudio@gmail.com</code>. Saat pertama kali form dikirim, FormSubmit akan mengirimkan email konfirmasi ke inbox tersebut. Cukup klik tombol <strong>"Activate Form"</strong> satu kali saja, dan seterusnya seluruh order akan otomatis masuk!
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-ivory-100 border border-ivory-200">
+                    <p class="font-semibold text-stone-800 mb-1">2. Pengujian Offline / Cadangan (Fallback):</p>
+                    <p class="text-xs">
+                        Jika form dibuka secara lokal/offline atau jika ingin mengirim cadangan lewat aplikasi email default perangkat, gunakan tombol <strong>"Preview & Salin Teks"</strong> lalu pilih <strong>"Kirim via Aplikasi Email (Mailto)"</strong> atau salin teks untuk dikirim via WhatsApp.
+                    </p>
+                </div>
+            </div>
+            <div class="pt-2 flex justify-end">
+                <button type="button" onclick="closeModal('guideModal')" class="px-5 py-2.5 rounded-xl bg-sage-700 text-white text-sm font-semibold hover:bg-sage-800 transition">
+                    Mengerti
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: PREVIEW & SALIN TEKS / MAILTO FALLBACK -->
+    <div id="previewModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-ivory-200 flex flex-col max-h-[90vh]">
+            <div class="flex items-center justify-between pb-3 border-b border-ivory-200 shrink-0">
+                <div>
+                    <h3 class="font-serif text-2xl font-bold text-sage-800">Ringkasan Data Order</h3>
+                    <p class="text-xs text-stone-500">Periksa kembali data sebelum dikirim ke Revolusi Creative Studio</p>
+                </div>
+                <button type="button" onclick="closeModal('previewModal')" class="p-1.5 rounded-full hover:bg-stone-100 text-stone-500">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="py-4 overflow-y-auto flex-grow">
+                <textarea id="summaryTextOutput" readonly rows="14"
+                    class="w-full rounded-2xl border border-stone-200 bg-ivory-50 p-4 font-mono text-xs text-stone-800 leading-relaxed focus:outline-none"></textarea>
+            </div>
+
+            <div class="pt-3 border-t border-ivory-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+                <button type="button" onclick="copySummaryText()"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-sage-800 font-semibold text-xs sm:text-sm transition">
+                    <i data-lucide="copy" class="w-4 h-4"></i>
+                    <span>Salin Teks Order</span>
+                </button>
+
+                <div class="flex w-full sm:w-auto gap-2">
+                    <button type="button" onclick="sendViaMailto()"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-champagne-500 text-champagne-600 hover:bg-amber-50 font-semibold text-xs sm:text-sm transition">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        <span>Kirim via Aplikasi Email (Mailto)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: KONFIRMASI RESET FORM -->
+    <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-ivory-200">
+            <div class="flex items-center gap-3 text-rose-600 mb-3">
+                <div class="p-2.5 rounded-full bg-rose-50">
+                    <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif text-xl font-bold text-stone-800">Reset Semua Data Form?</h3>
+            </div>
+            <p class="text-sm text-stone-600 mb-6">
+                Seluruh data yang sudah diisi dan draft yang tersimpan di browser ini akan dihapus. Tindakan ini tidak dapat dibatalkan.
+            </p>
+            <div class="flex justify-end gap-2.5">
+                <button type="button" onclick="closeModal('resetModal')" class="px-4 py-2.5 rounded-xl border border-stone-200 text-stone-600 text-sm font-medium hover:bg-stone-50">
+                    Batal
+                </button>
+                <button type="button" onclick="confirmResetForm()" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-semibold hover:bg-rose-700">
+                    Ya, Reset Form
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        const STORAGE_KEY = 'revolusi_wedding_order_draft_v1';
+        const form = document.getElementById('weddingOrderForm');
+        let bankCount = 1;
+        let uploadedFiles = []; // Menyimpan objek File untuk preview & hapus
+
+        // 1. Handle Pilihan Tema (Select vs Input Manual)
+        function handleTemaChange(val) {
+            const temaInput = document.getElementById('temaInput');
+            if (val === 'CUSTOM') {
+                temaInput.classList.remove('hidden');
+                temaInput.value = '';
+                temaInput.focus();
+            } else if (val === '') {
+                temaInput.classList.add('hidden');
+                temaInput.value = '';
+            } else {
+                temaInput.classList.add('hidden');
+                temaInput.value = val;
+            }
+            saveDraft();
+        }
+
+        // 2. Salin data Akad ke Resepsi jika dicentang
+        function copyAkadToResepsi(checkbox) {
+            if (checkbox.checked) {
+                document.getElementById('resepsiTanggal').value = document.getElementById('akadTanggal').value;
+                document.getElementById('resepsiTempat').value = document.getElementById('akadTempat').value;
+                document.getElementById('resepsiAlamat').value = document.getElementById('akadAlamat').value;
+                if (document.getElementById('mapsAkad').value && !document.getElementById('mapsResepsi').value) {
+                    document.getElementById('mapsResepsi').value = document.getElementById('mapsAkad').value;
+                }
+                showToast('Tanggal & lokasi Akad disalin ke Resepsi');
+                saveDraft();
+            }
+        }
+
+        // 3. Tambah Rekening / Amplop Digital Dinamis
+        function addBankAccount(savedData = null) {
+            bankCount++;
+            const container = document.getElementById('bankAccountsContainer');
+            const idx = bankCount;
+
+            const div = document.createElement('div');
+            div.className = 'bank-item p-4 sm:p-5 rounded-2xl bg-ivory-50/70 border border-ivory-200 relative';
+            div.innerHTML = `
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-sage-700">Rekening / E-Wallet #${idx}</span>
+                    <button type="button" onclick="removeBankAccount(this)" class="text-xs text-rose-500 hover:text-rose-700 inline-flex items-center gap-1 font-medium">
+                        <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Hapus
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-stone-600 mb-1">Bank / E-Wallet</label>
+                        <input type="text" name="Amplop_${idx}_Bank" value="${savedData?.bank || ''}" placeholder="Contoh: Mandiri / DANA"
+                            class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-stone-600 mb-1">Nama Pemilik Rekening</label>
+                        <input type="text" name="Amplop_${idx}_Nama" value="${savedData?.nama || ''}" placeholder="Contoh: Siti Fatimah"
+                            class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-stone-600 mb-1">Nomor Rekening / HP</label>
+                        <input type="text" name="Amplop_${idx}_Norek" value="${savedData?.norek || ''}" placeholder="Contoh: 08123456789"
+                            class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm focus:border-sage-600 focus:ring-2 focus:ring-sage-600/20 outline-none transition">
+                    </div>
+                </div>
+            `;
+            container.appendChild(div);
+            lucide.createIcons();
+            if (!savedData) saveDraft();
+        }
+
+        function removeBankAccount(btn) {
+            btn.closest('.bank-item').remove();
+            saveDraft();
+        }
+
+        // 4. Drag & Drop serta Multiple Photo Preview
+        const dropzone = document.getElementById('dropzone');
+        const photoInput = document.getElementById('photoInput');
+        const previewGrid = document.getElementById('photoPreviewGrid');
+
+        dropzone.addEventListener('click', () => photoInput.click());
+
+        dropzone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropzone.classList.add('border-sage-600', 'bg-sage-50');
+        });
+
+        dropzone.addEventListener('dragleave', () => {
+            dropzone.classList.remove('border-sage-600', 'bg-sage-50');
+        });
+
+        dropzone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropzone.classList.remove('border-sage-600', 'bg-sage-50');
+            if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+                handleFiles(e.dataTransfer.files);
+            }
+        });
+
+        photoInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) {
+                handleFiles(e.target.files);
+            }
+        });
+
+        function handleFiles(files) {
+            Array.from(files).forEach(file => {
+                if (file.type.startsWith('image/')) {
+                    uploadedFiles.push(file);
+                }
+            });
+            syncInputFiles();
+            renderPhotoPreviews();
+        }
+
+        function syncInputFiles() {
+            const dataTransfer = new DataTransfer();
+            uploadedFiles.forEach(file => dataTransfer.items.add(file));
+            photoInput.files = dataTransfer.files;
+        }
+
+        function renderPhotoPreviews() {
+            previewGrid.innerHTML = '';
+            if (uploadedFiles.length === 0) {
+                previewGrid.classList.add('hidden');
+                return;
+            }
+            previewGrid.classList.remove('hidden');
+
+            uploadedFiles.forEach((file, index) => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const card = document.createElement('div');
+                    card.className = 'relative group rounded-2xl overflow-hidden border border-ivory-200 bg-ivory-50 aspect-square shadow-sm';
+                    card.innerHTML = `
+                        <img src="${e.target.result}" alt="${file.name}" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-between p-2.5">
+                            <div class="flex justify-end">
+                                <button type="button" onclick="removePhoto(${index})" class="p-1.5 rounded-full bg-rose-600 text-white hover:bg-rose-700 shadow">
+                                    <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
+                            <p class="text-[11px] text-white truncate font-medium">${file.name}</p>
+                        </div>
+                    `;
+                    previewGrid.appendChild(card);
+                    lucide.createIcons();
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function removePhoto(index) {
+            uploadedFiles.splice(index, 1);
+            syncInputFiles();
+            renderPhotoPreviews();
+        }
+
+        // 5. Auto-Save Draft ke localStorage
+        function saveDraft() {
+            try {
+                const formData = new FormData(form);
+                const dataObj = {};
+                formData.forEach((value, key) => {
+                    if (key !== 'attachment' && key !== '_honey') {
+                        dataObj[key] = value;
+                    }
+                });
+                dataObj._temaSelect = document.getElementById('temaSelect').value;
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(dataObj));
+
+                const statusEl = document.getElementById('draft-status');
+                const now = new Date();
+                const timeStr = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' });
+                statusEl.textContent = `Draft tersimpan (${timeStr})`;
+            } catch (err) {
+                console.warn('Gagal menyimpan draft:', err);
+            }
+        }
+
+        function loadDraft() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return;
+                const data = JSON.parse(raw);
+
+                // Cek apakah ada rekening tambahan (>1)
+                let maxBank = 1;
+                Object.keys(data).forEach(k => {
+                    const match = k.match(/^Amplop_(\d+)_/);
+                    if (match) {
+                        const num = parseInt(match[1], 10);
+                        if (num > maxBank) maxBank = num;
+                    }
+                });
+                for (let i = 2; i <= maxBank; i++) {
+                    addBankAccount({
+                        bank: data[`Amplop_${i}_Bank`] || '',
+                        nama: data[`Amplop_${i}_Nama`] || '',
+                        norek: data[`Amplop_${i}_Norek`] || ''
+                    });
+                }
+
+                // Restore tema select
+                if (data._temaSelect) {
+                    const temaSelect = document.getElementById('temaSelect');
+                    temaSelect.value = data._temaSelect;
+                    if (data._temaSelect === 'CUSTOM') {
+                        document.getElementById('temaInput').classList.remove('hidden');
+                    }
+                }
+
+                // Isi semua input sesuai name
+                Object.entries(data).forEach(([key, val]) => {
+                    if (key.startsWith('_')) return;
+                    const fields = form.querySelectorAll(`[name="${key}"]`);
+                    fields.forEach(field => {
+                        if (field.type === 'radio') {
+                            field.checked = (field.value === val);
+                        } else if (field.type !== 'file') {
+                            field.value = val;
+                        }
+                    });
+                });
+            } catch (err) {
+                console.warn('Gagal memuat draft:', err);
+            }
+        }
+
+        form.addEventListener('input', saveDraft);
+        form.addEventListener('change', saveDraft);
+
+        // Update subjek email dinamis sebelum submit
+        form.addEventListener('submit', () => {
+            const pemesan = document.getElementById('namaPemesan').value || 'Klien';
+            const wanita = form.querySelector('[name="Wanita_Nama_Panggilan"]').value || 'Mempelai Wanita';
+            const pria = form.querySelector('[name="Pria_Nama_Panggilan"]').value || 'Mempelai Pria';
+            document.getElementById('hiddenSubject').value = `Order Wedding Invitation (${wanita} & ${pria}) - Pemesan: ${pemesan}`;
+
+            const btn = document.getElementById('submitBtn');
+            btn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Mengirim Data & Foto...</span>`;
+            lucide.createIcons();
+        });
+
+        // 6. Generate Ringkasan Teks untuk Preview / Salin / Mailto
+        function buildFormattedSummary() {
+            const fd = new FormData(form);
+            const g = (name) => (fd.get(name) || '-').toString().trim() || '-';
+
+            let bankLines = '';
+            document.querySelectorAll('.bank-item').forEach((item, index) => {
+                const idx = index + 1;
+                const b = item.querySelector(`[name^="Amplop_"][name$="_Bank"]`)?.value || '';
+                const n = item.querySelector(`[name^="Amplop_"][name$="_Nama"]`)?.value || '';
+                const r = item.querySelector(`[name^="Amplop_"][name$="_Norek"]`)?.value || '';
+                if (b || n || r) {
+                    bankLines += `• Bank ${idx}: ${b || '-'} | A/N: ${n || '-'} | No. Rek: ${r || '-'}\n`;
+                }
+            });
+            if (!bankLines) bankLines = '• (Tidak mencantumkan amplop digital)\n';
+
+            return `FORM ORDER WEDDING INVITATION
+by Revolusi Creative Studio
+
+Nama Pemesan : ${g('Nama_Pemesan')}
+No WA Aktif : ${g('No_WA_Aktif')}
+E-Mail : ${g('Email_Pemesan')}
+Tema : ${g('Tema_Undangan')}
+
+1. CALON MEMPELAI WANITA
+• Nama Lengkap : ${g('Wanita_Nama_Lengkap')}
+• Nama Panggilan : ${g('Wanita_Nama_Panggilan')}
+• Putri ke : ${g('Wanita_Putri_Ke')}
+• Nama Ortu : ${g('Wanita_Nama_Ortu')}
+
+2. CALON MEMPELAI PRIA
+• Nama Lengkap : ${g('Pria_Nama_Lengkap')}
+• Nama Panggilan : ${g('Pria_Nama_Panggilan')}
+• Putra ke : ${g('Pria_Putra_Ke')}
+• Nama Ortu : ${g('Pria_Nama_Ortu')}
+• Didahulukan : ${g('Urutan_Mempelai_Didahulukan')}
+
+3. AKAD / PEMBERKATAN
+• Hari, TGL : ${g('Akad_Hari_Tanggal')}
+• Jam : ${g('Akad_Jam')}
+• Tempat : ${g('Akad_Tempat')}
+• Alamat : ${g('Akad_Alamat')}
+
+4. RESEPSI
+• Hari, TGL : ${g('Resepsi_Hari_Tanggal')}
+• Jam : ${g('Resepsi_Jam')}
+• Tempat : ${g('Resepsi_Tempat')}
+• Alamat : ${g('Resepsi_Alamat')}
+
+5. DENAH LOKASI
+• Akad : ${g('Maps_Link_Akad')}
+• Resepsi : ${g('Maps_Link_Resepsi')}
+
+6. KADO FISIK
+• Jalan : ${g('Kado_Jalan')}
+• No Rumah : ${g('Kado_No_Rumah')}
+• Kelurahan : ${g('Kado_Kelurahan')}
+• Kecamatan : ${g('Kado_Kecamatan')}
+• Kota : ${g('Kado_Kota')}
+• Contact : ${g('Kado_Contact')}
+
+7. AMPLOP DIGITAL
+${bankLines}
+8. FOTO TERLAMPIR
+• Jumlah foto dipilih: ${uploadedFiles.length} file`;
+        }
+
+        function openPreviewSummary() {
+            document.getElementById('summaryTextOutput').value = buildFormattedSummary();
+            openModal('previewModal');
+        }
+
+        function copySummaryText() {
+            const textarea = document.getElementById('summaryTextOutput');
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            document.execCommand('copy');
+            showToast('Ringkasan order berhasil disalin ke clipboard!');
+        }
+
+        function sendViaMailto() {
+            const pemesan = document.getElementById('namaPemesan').value || 'Klien';
+            const subject = encodeURIComponent(`Form Order Wedding Invitation - ${pemesan}`);
+            const body = encodeURIComponent(buildFormattedSummary());
+            window.location.href = `mailto:revolusicreativestudio@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        // 7. Modal & Toast Helpers
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function confirmResetForm() {
+            localStorage.removeItem(STORAGE_KEY);
+            form.reset();
+            uploadedFiles = [];
+            renderPhotoPreviews();
+            document.getElementById('temaInput').classList.add('hidden');
+            // Hapus rekening tambahan sisakan 1
+            const items = document.querySelectorAll('.bank-item');
+            items.forEach((item, idx) => {
+                if (idx > 0) item.remove();
+            });
+            bankCount = 1;
+            closeModal('resetModal');
+            showToast('Form berhasil di-reset ke awal');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Muat draft tersimpan saat halaman dibuka
+        window.addEventListener('DOMContentLoaded', loadDraft);
+    </script>
+</body>
+</html>
